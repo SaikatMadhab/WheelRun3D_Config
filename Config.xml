@@ -2,4 +2,5 @@
 <Config>
 <CheckVersion value="false"/>
 <Version CV="0.0.8" FV="0.0.7"/>
+<AdI value="4"/>
 </Config>
