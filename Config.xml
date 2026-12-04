@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <Config>
-<CheckVersion value="false"/>
-<Version CV="0.0.8" FV="0.0.7"/>
+<CheckVersion value="true"/>
+<Version CV="0.0.8" FV=""/>
 <AdI value="2"/>
 </Config>
